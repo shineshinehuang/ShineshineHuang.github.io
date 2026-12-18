@@ -7,6 +7,8 @@ author_profile: true
 
 <p class="viz-lead">Outside of research, I paint and grow flowers — small, quiet ways of paying attention to the world.</p>
 
+<p class="viz-meta">Click any image to enlarge.</p>
+
 <h2>Oil Painting</h2>
 
 <p>Painting is one of my favorite ways to slow down and observe. A few pieces from my studio practice:</p>
@@ -45,6 +47,19 @@ author_profile: true
     <span class="viz-badge viz-badge--sand">Balcony garden</span>
     <h3>Growing Flowers</h3>
     <p>I also love growing flowers on my balcony. Tending the plants and watching them bloom is a quiet, rewarding hobby.</p>
+  </div>
+</div>
+
+<h2>Keeping Fish</h2>
+
+<div class="viz-story">
+  <div class="viz-story-media">
+    <img src="{{ '/images/hobbies/fish.jpg' | relative_url }}" alt="My fish in a tank next to my keyboard">
+  </div>
+  <div class="viz-story-body">
+    <span class="viz-badge viz-badge--blue">Work companion</span>
+    <h3>Keeping Fish</h3>
+    <p>I keep a fish on my desk. It is a quiet little companion while I work, and watching it swim is a welcome pause between tasks.</p>
   </div>
 </div>
 

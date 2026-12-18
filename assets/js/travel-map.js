@@ -59,6 +59,7 @@
       ];
 
       var bounds = [];
+      var markers = {};
 
       places.forEach(function (place) {
         var size = place.small ? 14 : 18;
@@ -87,9 +88,41 @@
           place.country + (place.year ? " · " + place.year : "")
         );
         bounds.push([place.lat, place.lng]);
+        markers[place.name] = { marker: marker, place: place };
       });
 
       map.fitBounds(bounds, { padding: [45, 45], maxZoom: 4 });
+
+      var cityButtons = Array.prototype.slice.call(document.querySelectorAll(".viz-tag--button[data-city]"));
+
+      cityButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          var item = markers[button.dataset.city];
+          if (!item) return;
+
+          cityButtons.forEach(function (other) {
+            other.classList.toggle("is-active", other === button);
+          });
+
+          map.flyTo(item.marker.getLatLng(), item.place.small ? 5 : 4, { duration: 1.2 });
+          item.marker.openPopup();
+
+          var mapRect = map.getContainer().getBoundingClientRect();
+          if (mapRect.top < 0 || mapRect.bottom > window.innerHeight) {
+            map.getContainer().scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+        });
+      });
+
+      var resetButton = document.getElementById("travel-map-reset");
+      if (resetButton) {
+        resetButton.addEventListener("click", function () {
+          cityButtons.forEach(function (button) {
+            button.classList.remove("is-active");
+          });
+          map.fitBounds(bounds, { padding: [45, 45], maxZoom: 4 });
+        });
+      }
     })
     .catch(function (error) {
       console.error("Travel map failed:", error);

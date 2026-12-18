@@ -15,7 +15,7 @@ redirect_from:
   <article class="viz-card viz-card--teal">
     <span class="viz-badge">{{ post.status | default: "Working paper" }}</span>
     <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-    <p class="viz-meta">{{ post.authors }} · {{ post.date | date: "%Y" }}</p>
+    <p class="viz-meta"><span class="viz-date">{{ post.date | date: "%Y" }}</span> · {{ post.authors }}</p>
     <p>{{ post.excerpt | strip_html }}</p>
     {% if post.question %}<p><strong>Question:</strong> {{ post.question }}</p>{% endif %}
     {% if post.data or post.methods %}
@@ -38,7 +38,7 @@ redirect_from:
   <article class="viz-card viz-card--blue">
     <span class="viz-badge viz-badge--blue">Research project</span>
     <h3>GovSim Studio: An Evidence-Based Serious Game Platform</h3>
-    <p class="viz-meta">Research team member · 2026</p>
+    <p class="viz-meta"><span class="viz-date">2026</span> · Research team member</p>
     <p>Contributed to framework design and testing for a serious game platform supporting evidence-based decision-making. The team was awarded full-project funding under Tsinghua University's 2026 Computational Social Science Research Award Program.</p>
     <div class="viz-tag-cloud">
       <span class="viz-tag">Serious game</span>
@@ -47,9 +47,9 @@ redirect_from:
     </div>
   </article>
   <article class="viz-card viz-card--sand">
-    <span class="viz-badge viz-badge--sand">Field research · 2023</span>
+    <span class="viz-badge viz-badge--sand">Field research</span>
     <h3>Yunnan Field Research</h3>
-    <p class="viz-meta">Zhejiang University–Yunnan University joint summer social practice team</p>
+    <p class="viz-meta"><span class="viz-date">2023</span> · Zhejiang University–Yunnan University joint summer social practice team</p>
     <p>Conducted field research in Baoshan, Yunnan, exploring rural industrial development and local governance. The team was recognized as a National Outstanding Team in the 2023 “Three Rural” Social Practice Program.</p>
     <div class="viz-tag-cloud">
       <span class="viz-tag">Field research</span>

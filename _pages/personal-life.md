@@ -7,6 +7,16 @@ author_profile: true
 
 <p class="viz-lead">A little window into life outside the office — travel, little adventures, and everyday moments.</p>
 
+<p class="viz-meta">Click any photo to enlarge.</p>
+
+<div class="viz-pet">
+  <img src="{{ '/images/pets/xicha.jpg' | relative_url }}" alt="Xicha, my cat">
+  <div class="viz-pet-body">
+    <span class="viz-badge viz-badge--rose">Cat</span>
+    <p><strong>Xicha</strong> — my cat.</p>
+  </div>
+</div>
+
 <h2>Travel Map</h2>
 
 <p>Places I have visited so far — including <strong>Munich, Paris, Chiang Mai, Kyoto, and Osaka</strong>, plus many cities across China.</p>
@@ -20,28 +30,29 @@ author_profile: true
   <span><i class="viz-dot" style="background:#e76f51;"></i>China</span>
 </div>
 
-<p class="viz-meta">Hover or click a pin for the city. Zoom in to explore the China cluster. Map data: Natural Earth.</p>
+<p class="viz-meta">Hover or click a pin, or choose a city below, to focus the map. Zoom in to explore the China cluster. Map data: Natural Earth.</p>
 
 <div class="viz-tag-cloud">
-  <span class="viz-tag">Munich</span>
-  <span class="viz-tag">Paris</span>
-  <span class="viz-tag">Chiang Mai</span>
-  <span class="viz-tag">Kyoto</span>
-  <span class="viz-tag">Osaka</span>
-  <span class="viz-tag">Hangzhou</span>
-  <span class="viz-tag">Hong Kong</span>
-  <span class="viz-tag">Shenzhen</span>
-  <span class="viz-tag">Shanghai</span>
-  <span class="viz-tag">Beijing</span>
-  <span class="viz-tag">Nanjing</span>
-  <span class="viz-tag">Suzhou</span>
-  <span class="viz-tag">Changzhou</span>
-  <span class="viz-tag">Dali</span>
-  <span class="viz-tag">Lijiang</span>
-  <span class="viz-tag">Dalian</span>
-  <span class="viz-tag">Qingdao</span>
-  <span class="viz-tag">Nanchang</span>
-  <span class="viz-tag">Chongqing</span>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Munich">Munich</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Paris">Paris</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Chiang Mai">Chiang Mai</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Kyoto">Kyoto</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Osaka">Osaka</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Hangzhou">Hangzhou</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Hong Kong">Hong Kong</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Shenzhen">Shenzhen</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Shanghai">Shanghai</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Beijing">Beijing</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Nanjing">Nanjing</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Suzhou">Suzhou</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Changzhou">Changzhou</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Dali">Dali</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Lijiang">Lijiang</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Dalian">Dalian</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Qingdao">Qingdao</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Nanchang">Nanchang</button>
+  <button type="button" class="viz-tag viz-tag--button" data-city="Chongqing">Chongqing</button>
+  <button type="button" class="viz-tag viz-tag--button" id="travel-map-reset">All places</button>
 </div>
 
 <h2>Travel Journal</h2>
@@ -56,12 +67,12 @@ author_profile: true
     <figcaption><strong>Chiang Mai, Thailand</strong>City walk with classmates from Chiang Mai University.</figcaption>
   </figure>
   <figure class="viz-journal-card">
-    <img src="{{ '/images/travel/kyoto-night.jpg' | relative_url }}" alt="Kyoto at night">
-    <figcaption><strong>Kyoto, Japan</strong>Kyoto by night.</figcaption>
+    <img src="{{ '/images/travel/chiang-mai-elephant.jpg' | relative_url }}" alt="With an elephant in Chiang Mai">
+    <figcaption><strong>Chiang Mai, Thailand</strong>With an elephant in Chiang Mai.</figcaption>
   </figure>
   <figure class="viz-journal-card">
-    <img src="{{ '/images/travel-snapshot.jpg' | relative_url }}" alt="Travel snapshot">
-    <figcaption><strong>On the road</strong>A favorite travel moment.</figcaption>
+    <img src="{{ '/images/travel/kyoto-night.jpg' | relative_url }}" alt="Kyoto at night">
+    <figcaption><strong>Kyoto, Japan</strong>Kyoto by night.</figcaption>
   </figure>
 </div>
 

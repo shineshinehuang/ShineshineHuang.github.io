@@ -55,9 +55,8 @@ redirect_from:
       <img src="{{ '/images/logos/zju.png' | relative_url }}" alt="Zhejiang University logo">
     </div>
     <div class="viz-journey-body">
-      <div class="viz-timeline-date">2025 – Present</div>
       <h3>Ph.D. in Accounting</h3>
-      <p class="viz-meta">Zhejiang University · School of Management</p>
+      <p class="viz-meta"><span class="viz-date">2025–Present</span> · Zhejiang University · School of Management</p>
       <p class="viz-meta">Advisor: Weidong Xu</p>
     </div>
   </div>
@@ -66,9 +65,8 @@ redirect_from:
       <img src="{{ '/images/logos/zju.png' | relative_url }}" alt="Zhejiang University logo">
     </div>
     <div class="viz-journey-body">
-      <div class="viz-timeline-date">2021 – 2025</div>
       <h3>B.S. in Accounting <span class="viz-badge viz-badge--sand">Interdisciplinary</span></h3>
-      <p class="viz-meta">Zhejiang University · School of Management</p>
+      <p class="viz-meta"><span class="viz-date">2021–2025</span> · Zhejiang University · School of Management</p>
       <p class="viz-meta">Minor in Public Administration · Chu Kochen Honors College</p>
     </div>
   </div>
