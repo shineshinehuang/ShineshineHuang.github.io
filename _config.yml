@@ -8,10 +8,10 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Shineshine Huang / Personal Homepage"
+title                    : "Shanshan Huang"
 title_separator          : "-"
-name                     : &name "Shineshine Huang"
-description              : &description "a third year undergraduate student at Zhejiang University"
+name                     : &name "Shanshan Huang"
+description              : &description "Ph.D. student in Accounting at Zhejiang University"
 url                      : https://ShineshineHuang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "shineshinehuang/ShineshineHuang.github.io"
@@ -22,13 +22,13 @@ repository               : "shineshinehuang/ShineshineHuang.github.io"
 author:
   # Biographic information
   avatar           : "shinehuang.png"
-  name             : "Shineshine Huang"
+  name             : "Shanshan Huang"
   pronouns         : # example: "she/her"  
-  bio              : "Zhejiang University"
-  location         : "China Hangzhou"
+  bio              : "Ph.D. Student in Accounting"
+  location         : "Hangzhou, China"
   employer         : 
   uri              : # URL
-  email            : 
+  email            : "huangshanshan@zju.edu.cn"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
@@ -48,7 +48,7 @@ author:
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # URL
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username

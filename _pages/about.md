@@ -8,8 +8,8 @@ redirect_from:
   - /about.html
 ---
 
-I'm a third year undergraduate student from [School of Management](http://www.som.zju.edu.cn/), [Zhejiang University](https://www.zju.edu.cn/). 
+I am a first-year Ph.D. student in Accounting at the [School of Management](http://www.som.zju.edu.cn/), [Zhejiang University](https://www.zju.edu.cn/), advised by Weidong Xu.
 
-I have a very cute boyfriend named He Xu
+My research examines voluntary disclosure, future research disclosures, and cross-border venture capital, using empirical and text-based methods. I am also interested in ESG standards and LLM-based text analysis.
 
-[Email](mailto:shinehuanghss@gmail,com) / [Github](https://github.com/shineshinehuang) / [Wechat](../images/wechat.jpg)
+[Email](mailto:huangshanshan@zju.edu.cn) / [Github](https://github.com/shineshinehuang)
