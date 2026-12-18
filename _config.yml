@@ -21,7 +21,7 @@ repository               : "shineshinehuang/ShineshineHuang.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "shanshan-avatar.jpg"
+  avatar           : "shanshan-avatar-half.jpg"
   name             : "Shanshan Huang"
   pronouns         : # example: "she/her"  
   bio              : "Second-year Ph.D. Student in Accounting"

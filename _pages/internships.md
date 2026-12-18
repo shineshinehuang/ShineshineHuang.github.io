@@ -33,6 +33,7 @@ author_profile: true
 
 <div class="viz-grid">
   <article class="viz-card viz-card--teal">
+    <img class="viz-logo viz-logo--kpmg" src="{{ '/images/logos/kpmg.svg' | relative_url }}" alt="KPMG logo">
     <span class="viz-badge">KPMG · Nanjing</span>
     <h3>Audit Intern</h3>
     <p class="viz-meta">Feb.–Mar. 2024</p>
@@ -46,6 +47,7 @@ author_profile: true
     </div>
   </article>
   <article class="viz-card viz-card--sand">
+    <img class="viz-logo viz-logo--zhx" src="{{ '/images/logos/zhongxinghua.png' | relative_url }}" alt="Zhongxinghua CPAs logo">
     <span class="viz-badge viz-badge--sand">Zhongxinghua CPAs</span>
     <h3>Audit Intern</h3>
     <p class="viz-meta">Jul.–Aug. 2023</p>

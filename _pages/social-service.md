@@ -5,37 +5,40 @@ permalink: /social-service/
 author_profile: true
 ---
 
-<p class="viz-lead">Contributing to standards and events beyond the classroom.</p>
+<p class="viz-lead">Standards, service, and stories beyond the classroom.</p>
 
 <div class="viz-grid">
   <div class="viz-card viz-stat"><div class="num">1</div><div class="label">Published ESG standard</div></div>
   <div class="viz-card viz-stat"><div class="num">1</div><div class="label">International sporting event</div></div>
-  <div class="viz-card viz-stat"><div class="num">2023–2025</div><div class="label">Service window</div></div>
+  <div class="viz-card viz-stat"><div class="num">2023–2026</div><div class="label">Service window</div></div>
 </div>
 
-<h2>Roles &amp; Contributions</h2>
+<h2>Stories of Service</h2>
 
-<div class="viz-grid">
-  <article class="viz-card viz-card--teal">
-    <span class="viz-badge">2025 · ESG standard</span>
-    <h3>ESG Standard Development</h3>
-    <p class="viz-meta">Contributor · Zhejiang University team</p>
-    <p>Contributed to indicator design for the published <em>ESG Performance Evaluation Guidelines for Nonferrous Metals Enterprises</em>; Zhejiang University was a participating drafting institution.</p>
-    <div class="viz-tag-cloud">
-      <span class="viz-tag">ESG</span>
-      <span class="viz-tag">Indicator design</span>
-      <span class="viz-tag">Standard development</span>
-    </div>
-  </article>
-  <article class="viz-card viz-card--coral">
+<div class="viz-story">
+  <div class="viz-story-media">
+    <img src="{{ '/images/social-service/esg-standard.jpg' | relative_url }}" alt="Cover of the T/CNIA 0341—2026 ESG performance evaluation guideline">
+  </div>
+  <div class="viz-story-body">
+    <span class="viz-badge">2026 · ESG standard</span>
+    <h3>Guideline for assessment of environmental, social and governance (ESG) performance of nonferrous metals enterprises</h3>
+    <p class="viz-meta">Contributor · Zhejiang University team (2025–2026)</p>
+    <p>The standard <strong>T/CNIA 0341—2026</strong> provides an industry-specific framework for assessing ESG performance of nonferrous metals enterprises. As a contributor on Zhejiang University's team, I helped translate ESG concepts into practical assessment indicators.</p>
+    <p class="viz-meta">《有色金属企业环境、社会及治理（ESG）表现评价导则》</p>
+    <p class="viz-meta">Published 17 April 2026 · Effective 1 September 2026 · Issued by China Nonferrous Metals Industry Association</p>
+    <p><a class="viz-btn" href="https://mp.weixin.qq.com/s/5JrsoXBL-xJhVRKx8YNYgw" target="_blank" rel="noopener">Read the official announcement →</a></p>
+  </div>
+</div>
+
+<div class="viz-story viz-story--flip">
+  <div class="viz-story-media">
+    <img src="{{ '/images/social-service/asian-games.jpg' | relative_url }}" alt="At the Hangzhou Asian Games with an Asian Gymnastics Union vice president">
+  </div>
+  <div class="viz-story-body">
     <span class="viz-badge viz-badge--coral">Sep–Oct 2023 · Volunteer</span>
     <h3>Hangzhou Asian Games</h3>
-    <p class="viz-meta">Volunteer</p>
-    <p>Provided English interpretation for an Asian Gymnastics Union vice president and supported ceremony coordination.</p>
-    <div class="viz-tag-cloud">
-      <span class="viz-tag">English interpretation</span>
-      <span class="viz-tag">Event coordination</span>
-      <span class="viz-tag">Volunteer</span>
-    </div>
-  </article>
+    <p class="viz-meta">Volunteer · English interpretation &amp; ceremony coordination</p>
+    <p>I provided English interpretation for an Asian Gymnastics Union vice president and supported ceremony coordination during the Hangzhou Asian Games.</p>
+    <p>The role brought together language, protocol, and event coordination — a memorable experience of contributing to a major international event.</p>
+  </div>
 </div>

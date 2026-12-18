@@ -1,0 +1,74 @@
+(function () {
+  var el = document.getElementById("travel-map");
+  if (!el || typeof L === "undefined") return;
+
+  var map = L.map(el, {
+    zoomControl: true,
+    scrollWheelZoom: false,
+    attributionControl: true,
+    minZoom: 1,
+    maxZoom: 5,
+    worldCopyJump: true
+  }).setView([30, 70], 2);
+
+  if (map.attributionControl) {
+    map.attributionControl.addAttribution("Map data: Natural Earth");
+  }
+
+  function styleCountry(feature) {
+    return {
+      fillColor: "#dbeafe",
+      fillOpacity: 0.95,
+      color: "#ffffff",
+      weight: 0.5
+    };
+  }
+
+  fetch(el.dataset.geojson)
+    .then(function (response) { return response.json(); })
+    .then(function (world) {
+      L.geoJSON(world, {
+        style: styleCountry,
+        interactive: false
+      }).addTo(map);
+
+      var places = [
+        { name: "Munich", country: "Germany", year: "2019", lat: 48.1351, lng: 11.5820, color: "#2a9d8f" },
+        { name: "Paris", country: "France", year: "2019", lat: 48.8566, lng: 2.3522, color: "#2a9d8f" },
+        { name: "Chiang Mai", country: "Thailand", year: "2025", lat: 18.7883, lng: 98.9853, color: "#e9c46a" },
+        { name: "Kyoto", country: "Japan", year: "2025", lat: 35.0116, lng: 135.7681, color: "#e9c46a" },
+        { name: "Osaka", country: "Japan", year: "2025", lat: 34.6937, lng: 135.5023, color: "#e9c46a" }
+      ];
+
+      var bounds = [];
+
+      places.forEach(function (place) {
+        var icon = L.divIcon({
+          className: "viz-pin",
+          html: '<span class="viz-pin-dot" style="--pin-color:' + place.color + '"></span>',
+          iconSize: [18, 18],
+          iconAnchor: [9, 9],
+          popupAnchor: [0, -10]
+        });
+
+        var marker = L.marker([place.lat, place.lng], {
+          icon: icon,
+          riseOnHover: true
+        }).addTo(map);
+
+        marker.bindTooltip(place.name + " · " + place.year, {
+          direction: "top",
+          offset: [0, -8],
+          opacity: 0.9
+        });
+
+        marker.bindPopup("<strong>" + place.name + "</strong><br>" + place.country + " · " + place.year);
+        bounds.push([place.lat, place.lng]);
+      });
+
+      map.fitBounds(bounds, { padding: [45, 45], maxZoom: 4 });
+    })
+    .catch(function (error) {
+      console.error("Travel map failed:", error);
+    });
+})();

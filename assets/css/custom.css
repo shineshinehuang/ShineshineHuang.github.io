@@ -336,3 +336,306 @@
 .greedy-nav .visible-links a {
   margin: 0 0.65rem;
 }
+
+/* slightly larger, centred half-body avatar */
+.author__avatar img {
+  max-width: 200px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.12);
+}
+
+/* nicer page headings and links */
+.page__title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.page__content h2 {
+  border-bottom-color: #d3eae6;
+}
+
+.page__content a {
+  color: #0f766e;
+}
+
+.page__content a:hover {
+  color: #115e59;
+}
+
+/* academic journey cards with school logo */
+.viz-journey {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1.2rem 0 1.4rem;
+}
+
+.viz-journey-item {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 1.1rem;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 1rem 1.15rem;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+.viz-journey-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.viz-journey-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.viz-journey-body h3 {
+  margin: 0.1rem 0 0.2rem;
+  line-height: 1.25;
+}
+
+.viz-journey-body p {
+  margin: 0;
+}
+
+.viz-journey-body .viz-badge {
+  margin-left: 0.35rem;
+  vertical-align: middle;
+}
+
+.viz-interdisciplinary {
+  background: linear-gradient(135deg, #fff7e6, #f0fdfa);
+  border: 1px solid #f1dfb8;
+  border-radius: 16px;
+  padding: 1rem 1.2rem;
+  margin: 1rem 0 1.2rem;
+}
+
+.viz-interdisciplinary p {
+  margin: 0.35rem 0 0;
+}
+
+.viz-interdisciplinary strong {
+  color: #0f172a;
+}
+
+/* story cards for social service */
+.viz-story {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 1.4rem;
+  align-items: start;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 1.15rem;
+  margin: 1.2rem 0 1.7rem;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.viz-story--flip {
+  grid-template-columns: 1fr 280px;
+}
+
+.viz-story--flip .viz-story-media {
+  order: 2;
+}
+
+.viz-story-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
+}
+
+.viz-story-body h3 {
+  margin: 0.35rem 0 0.45rem;
+  line-height: 1.3;
+}
+
+.viz-story-body p {
+  margin-bottom: 0.7rem;
+}
+
+@media (max-width: 800px) {
+  .viz-story,
+  .viz-story--flip {
+    grid-template-columns: 1fr;
+  }
+
+  .viz-story--flip .viz-story-media {
+    order: 0;
+  }
+}
+
+.viz-btn {
+  display: inline-block;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: #0f766e;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 0.86rem;
+  text-decoration: none !important;
+}
+
+.viz-btn:hover {
+  background: #115e59;
+}
+
+/* company / school logos */
+.viz-logo {
+  display: block;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 0.55rem;
+}
+
+.viz-logo--kpmg {
+  height: 34px;
+  max-width: 150px;
+}
+
+.viz-logo--zhx {
+  height: 28px;
+  max-width: 170px;
+}
+
+/* artwork gallery */
+.viz-art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+  margin: 1rem 0 1.8rem;
+  align-items: start;
+}
+
+.viz-art {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.viz-art:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.1);
+}
+
+.viz-art img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.viz-art-body {
+  padding: 0.75rem 0.85rem;
+}
+
+.viz-art-body h3 {
+  margin: 0 0 0.15rem;
+  font-size: 1rem;
+}
+
+.viz-art-body p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+/* travel map */
+.viz-map {
+  height: 420px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  margin: 1rem 0 0.6rem;
+  background: #eef6fb;
+}
+
+.viz-map.leaflet-container {
+  font-family: inherit;
+  background: #eef6fb;
+}
+
+.viz-legend {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: #475569;
+  margin: 0.2rem 0 1rem;
+}
+
+.viz-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.viz-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.viz-pin {
+  background: transparent;
+  border: none;
+}
+
+.viz-pin-dot {
+  width: 14px;
+  height: 14px;
+  margin: 2px;
+  border-radius: 50%;
+  background: var(--pin-color);
+  display: block;
+  box-shadow: 0 0 0 4px rgba(42, 157, 143, 0.16), 0 0 12px var(--pin-color);
+  position: relative;
+}
+
+.viz-pin-dot::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px solid var(--pin-color);
+  opacity: 0.35;
+  animation: viz-pulse 2.4s ease-out infinite;
+}
+
+@keyframes viz-pulse {
+  0% {
+    transform: scale(0.7);
+    opacity: 0.6;
+  }
+  70%,
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .viz-map {
+    height: 320px;
+  }
+}

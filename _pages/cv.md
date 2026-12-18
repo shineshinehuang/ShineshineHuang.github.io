@@ -38,8 +38,8 @@ Internships
 
 Social Service
 ======
-* **ESG Standard Development**, Contributor, Zhejiang University team, 2025
-  * Indicator design for the published ESG Performance Evaluation Guidelines for Nonferrous Metals Enterprises
+* **ESG Standard Development**, Contributor, Zhejiang University team, 2025–2026
+  * Indicator design for the published **T/CNIA 0341—2026** *Guideline for assessment of environmental, social and governance (ESG) performance of nonferrous metals enterprises*
 * **Hangzhou Asian Games — Volunteer**, Sep.–Oct. 2023
   * English interpretation for an Asian Gymnastics Union vice president; ceremony coordination
 
