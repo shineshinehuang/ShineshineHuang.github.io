@@ -20,7 +20,7 @@ author_profile: true
   <span><i class="viz-dot" style="background:#e76f51;"></i>China</span>
 </div>
 
-<p class="viz-meta">Hover or click a pin for the city. Map data: Natural Earth.</p>
+<p class="viz-meta">Hover or click a pin for the city. Zoom in to explore the China cluster. Map data: Natural Earth.</p>
 
 <div class="viz-tag-cloud">
   <span class="viz-tag">Munich</span>

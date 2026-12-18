@@ -745,6 +745,18 @@
   position: relative;
 }
 
+.viz-pin-dot--calm {
+  width: 10px;
+  height: 10px;
+  margin: 2px;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.7), 0 0 8px var(--pin-color);
+}
+
+.viz-pin-dot--calm::after {
+  display: none;
+  animation: none;
+}
+
 .viz-pin-dot::after {
   content: "";
   position: absolute;

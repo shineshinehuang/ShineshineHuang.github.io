@@ -42,30 +42,32 @@
         { name: "Chiang Mai", country: "Thailand", year: "2025", lat: 18.7883, lng: 98.9853, color: gold },
         { name: "Kyoto", country: "Japan", year: "2025", lat: 35.0116, lng: 135.7681, color: gold },
         { name: "Osaka", country: "Japan", year: "2025", lat: 34.6937, lng: 135.5023, color: gold },
-        { name: "Hangzhou", country: "China", lat: 30.2741, lng: 120.1551, color: coral },
-        { name: "Hong Kong", country: "China", lat: 22.3193, lng: 114.1694, color: coral },
-        { name: "Shenzhen", country: "China", lat: 22.5431, lng: 114.0579, color: coral },
-        { name: "Shanghai", country: "China", lat: 31.2304, lng: 121.4737, color: coral },
-        { name: "Beijing", country: "China", lat: 39.9042, lng: 116.4074, color: coral },
-        { name: "Nanjing", country: "China", lat: 32.0603, lng: 118.7969, color: coral },
-        { name: "Suzhou", country: "China", lat: 31.2989, lng: 120.5853, color: coral },
-        { name: "Changzhou", country: "China", lat: 31.8107, lng: 119.9737, color: coral },
-        { name: "Dali", country: "China", lat: 25.6065, lng: 100.2676, color: coral },
-        { name: "Lijiang", country: "China", lat: 26.8550, lng: 100.2278, color: coral },
-        { name: "Dalian", country: "China", lat: 38.9140, lng: 121.6147, color: coral },
-        { name: "Qingdao", country: "China", lat: 36.0671, lng: 120.3826, color: coral },
-        { name: "Nanchang", country: "China", lat: 28.6820, lng: 115.8579, color: coral },
-        { name: "Chongqing", country: "China", lat: 29.5630, lng: 106.5516, color: coral }
+        { name: "Hangzhou", country: "China", small: true, lat: 30.2741, lng: 120.1551, color: coral },
+        { name: "Hong Kong", country: "China", small: true, lat: 22.3193, lng: 114.1694, color: coral },
+        { name: "Shenzhen", country: "China", small: true, lat: 22.5431, lng: 114.0579, color: coral },
+        { name: "Shanghai", country: "China", small: true, lat: 31.2304, lng: 121.4737, color: coral },
+        { name: "Beijing", country: "China", small: true, lat: 39.9042, lng: 116.4074, color: coral },
+        { name: "Nanjing", country: "China", small: true, lat: 32.0603, lng: 118.7969, color: coral },
+        { name: "Suzhou", country: "China", small: true, lat: 31.2989, lng: 120.5853, color: coral },
+        { name: "Changzhou", country: "China", small: true, lat: 31.8107, lng: 119.9737, color: coral },
+        { name: "Dali", country: "China", small: true, lat: 25.6065, lng: 100.2676, color: coral },
+        { name: "Lijiang", country: "China", small: true, lat: 26.8550, lng: 100.2278, color: coral },
+        { name: "Dalian", country: "China", small: true, lat: 38.9140, lng: 121.6147, color: coral },
+        { name: "Qingdao", country: "China", small: true, lat: 36.0671, lng: 120.3826, color: coral },
+        { name: "Nanchang", country: "China", small: true, lat: 28.6820, lng: 115.8579, color: coral },
+        { name: "Chongqing", country: "China", small: true, lat: 29.5630, lng: 106.5516, color: coral }
       ];
 
       var bounds = [];
 
       places.forEach(function (place) {
+        var size = place.small ? 14 : 18;
+        var dotClass = "viz-pin-dot" + (place.small ? " viz-pin-dot--calm" : "");
         var icon = L.divIcon({
           className: "viz-pin",
-          html: '<span class="viz-pin-dot" style="--pin-color:' + place.color + '"></span>',
-          iconSize: [18, 18],
-          iconAnchor: [9, 9],
+          html: '<span class="' + dotClass + '" style="--pin-color:' + place.color + '"></span>',
+          iconSize: [size, size],
+          iconAnchor: [size / 2, size / 2],
           popupAnchor: [0, -10]
         });
 
