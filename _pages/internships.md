@@ -19,13 +19,13 @@ author_profile: true
   <div class="viz-gantt-row">
     <div class="viz-gantt-label"><strong>Zhongxinghua CPAs</strong><br><span class="viz-meta">Audit Intern</span></div>
     <div class="viz-gantt-track">
-      <div class="viz-gantt-bar" style="left: 0%; width: 17%;">Jul–Aug 2023</div>
+      <div class="viz-gantt-bar" style="left: 0%; width: 17%;">Jul–Aug</div>
     </div>
   </div>
   <div class="viz-gantt-row">
     <div class="viz-gantt-label"><strong>KPMG, Nanjing</strong><br><span class="viz-meta">Audit Intern</span></div>
     <div class="viz-gantt-track">
-      <div class="viz-gantt-bar" style="left: 58%; width: 17%;">Feb–Mar 2024</div>
+      <div class="viz-gantt-bar" style="left: 58%; width: 17%;">Feb–Mar</div>
     </div>
   </div>
   <div class="viz-gantt-axis"><span>Jul 2023</span><span>Jun 2024</span></div>

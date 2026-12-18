@@ -30,4 +30,4 @@ author_profile: true
   <div class="viz-photo">Artwork 6<br><span class="viz-meta">coming soon</span></div>
 </div>
 
-<p class="viz-note">More paintings and process notes are on the way. Send me your favorite works and I will add them here.</p>
+<p class="viz-note">More paintings and process notes are on the way.</p>

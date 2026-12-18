@@ -24,7 +24,7 @@
 
 .viz-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: 1rem;
   margin: 1.1rem 0 1.6rem;
 }
@@ -330,4 +330,9 @@
 .viz-link {
   font-weight: 600;
   color: #0f766e;
+}
+
+/* keep all nav items visible a little longer */
+.greedy-nav .visible-links a {
+  margin: 0 0.65rem;
 }
