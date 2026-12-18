@@ -5,6 +5,9 @@
   if (images.length) {
     var overlay = document.createElement("div");
     overlay.className = "viz-lightbox";
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.setAttribute("aria-label", "Image preview");
     overlay.setAttribute("aria-hidden", "true");
     overlay.innerHTML =
       '<button type="button" class="viz-lightbox-close" aria-label="Close image">×</button>' +

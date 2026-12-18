@@ -101,7 +101,9 @@
           if (!item) return;
 
           cityButtons.forEach(function (other) {
-            other.classList.toggle("is-active", other === button);
+            var isActive = other === button;
+            other.classList.toggle("is-active", isActive);
+            other.setAttribute("aria-pressed", isActive ? "true" : "false");
           });
 
           map.flyTo(item.marker.getLatLng(), item.place.small ? 5 : 4, { duration: 1.2 });
@@ -119,7 +121,9 @@
         resetButton.addEventListener("click", function () {
           cityButtons.forEach(function (button) {
             button.classList.remove("is-active");
+            button.setAttribute("aria-pressed", "false");
           });
+          map.closePopup();
           map.fitBounds(bounds, { padding: [45, 45], maxZoom: 4 });
         });
       }
