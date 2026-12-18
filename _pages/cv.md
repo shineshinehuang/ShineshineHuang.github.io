@@ -28,6 +28,9 @@ Research Experience
   * Develops country-year and bilateral panel designs
 * **GovSim Studio: An Evidence-Based Serious Game Platform** (research team member, 2026)
   * Contributed to framework design and testing; the team was awarded full-project funding under Tsinghua University's 2026 Computational Social Science Research Award Program
+* **Yunnan Field Research** (Zhejiang University–Yunnan University joint summer social practice team, 2023)
+  * Conducted field research in Baoshan, Yunnan, examining rural industrial development and local governance
+  * Team recognized as a National Outstanding Team in the 2023 “Three Rural” Social Practice Program
 
 Internships
 ======
@@ -42,6 +45,7 @@ Social Service
   * Indicator design for the published **T/CNIA 0341—2026** *Guideline for assessment of environmental, social and governance (ESG) performance of nonferrous metals enterprises*
 * **Hangzhou Asian Games — Volunteer**, Sep.–Oct. 2023
   * English interpretation for an Asian Gymnastics Union vice president; ceremony coordination
+* **Cumulative volunteer service**: 250+ hours
 
 Skills
 ======

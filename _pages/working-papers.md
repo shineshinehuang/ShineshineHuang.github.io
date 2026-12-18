@@ -32,7 +32,7 @@ redirect_from:
 {% endfor %}
 </div>
 
-<h2>Research Project</h2>
+<h2>Research Projects</h2>
 
 <div class="viz-grid">
   <article class="viz-card viz-card--blue">
@@ -45,5 +45,17 @@ redirect_from:
       <span class="viz-tag">Evidence-based decision-making</span>
       <span class="viz-tag">Computational social science</span>
     </div>
+  </article>
+  <article class="viz-card viz-card--sand">
+    <span class="viz-badge viz-badge--sand">Field research · 2023</span>
+    <h3>Yunnan Field Research</h3>
+    <p class="viz-meta">Zhejiang University–Yunnan University joint summer social practice team</p>
+    <p>Conducted field research in Baoshan, Yunnan, exploring rural industrial development and local governance. The team was recognized as a National Outstanding Team in the 2023 “Three Rural” Social Practice Program.</p>
+    <div class="viz-tag-cloud">
+      <span class="viz-tag">Field research</span>
+      <span class="viz-tag">Rural revitalization</span>
+      <span class="viz-tag">Local governance</span>
+    </div>
+    <p><a class="viz-link" href="https://mp.weixin.qq.com/s?__biz=MjM5MTM3NDc2Mw==&mid=2650082239&idx=3&sn=559f5a75e712555322df9a699ce79331" target="_blank" rel="noopener">Read the field note →</a></p>
   </article>
 </div>

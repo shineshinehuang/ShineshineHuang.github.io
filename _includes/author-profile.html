@@ -16,6 +16,7 @@
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
+    {% if author.nickname %}<p class="author__nickname"><span aria-hidden="true">✦</span> {{ author.nickname }}</p>{% endif %}
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
@@ -35,6 +36,9 @@
       {% endif %}
       {% if author.email %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
+      {% endif %}
+      {% if author.email_alt %}
+        <li><a href="mailto:{{ author.email_alt }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>Gmail</a></li>
       {% endif %}
 
       <!-- Font Awesome and Academicons icons / Academic websites -->

@@ -10,8 +10,10 @@ redirect_from:
 
 <div class="viz-hero">
   <p class="viz-lead"><strong>Second-year Ph.D. student in Accounting</strong> at the <a href="http://www.som.zju.edu.cn/">School of Management</a>, <a href="https://www.zju.edu.cn/">Zhejiang University</a>, advised by <strong>Weidong Xu</strong>.</p>
+  <p class="viz-shine-tag"><span aria-hidden="true">✦</span> You can call me <span class="viz-shine">Shine</span></p>
   <p>My research interests lie in <strong>voluntary disclosure</strong>, <strong>ESG</strong>, <strong>venture capital</strong>, and <strong>informal institutions</strong>, examined with empirical and text-based methods.</p>
-  <p><a href="mailto:huangshanshan@zju.edu.cn">Email</a> · <a href="https://github.com/shineshinehuang">GitHub</a> · Hangzhou, China</p>
+  <p><strong>Email</strong> · <a href="mailto:huangshanshan@zju.edu.cn">huangshanshan@zju.edu.cn</a> (ZJU) · <a href="mailto:shinehuanghss@gmail.com">shinehuanghss@gmail.com</a> (Gmail)</p>
+  <p><a href="https://github.com/shineshinehuang">GitHub</a> · Hangzhou, China</p>
 </div>
 
 <div class="viz-grid">

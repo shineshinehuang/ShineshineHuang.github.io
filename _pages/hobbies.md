@@ -7,7 +7,7 @@ author_profile: true
 
 <p class="viz-lead">Outside of research, I paint and grow flowers — small, quiet ways of paying attention to the world.</p>
 
-<h2>🎨 Oil Painting</h2>
+<h2>Oil Painting</h2>
 
 <p>Painting is one of my favorite ways to slow down and observe. A few pieces from my studio practice:</p>
 
@@ -35,7 +35,7 @@ author_profile: true
   </article>
 </div>
 
-<h2>🌿 Growing Flowers</h2>
+<h2>Growing Flowers</h2>
 
 <div class="viz-story">
   <div class="viz-story-media">
