@@ -1,0 +1,49 @@
+---
+layout: single
+title: "Working Papers"
+permalink: /working-papers/
+author_profile: true
+redirect_from:
+  - /publications/
+  - /publications.html
+---
+
+<p class="viz-lead">Working papers and ongoing research projects. Click through to read more on each paper's page.</p>
+
+<div class="viz-grid">
+{% for post in site.publications reversed %}
+  <article class="viz-card viz-card--teal">
+    <span class="viz-badge">{{ post.status | default: "Working paper" }}</span>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    <p class="viz-meta">{{ post.authors }} · {{ post.date | date: "%Y" }}</p>
+    <p>{{ post.excerpt | strip_html }}</p>
+    {% if post.question %}<p><strong>Question:</strong> {{ post.question }}</p>{% endif %}
+    {% if post.data or post.methods %}
+    <div class="viz-mini">
+      {% if post.data %}<div class="viz-mini-item"><strong>Data / design</strong>{{ post.data }}</div>{% endif %}
+      {% if post.methods %}<div class="viz-mini-item"><strong>Methods</strong>{{ post.methods }}</div>{% endif %}
+    </div>
+    {% endif %}
+    <div class="viz-tag-cloud">
+      {% for tag in post.tags %}<span class="viz-tag">{{ tag }}</span>{% endfor %}
+    </div>
+    <p><a class="viz-link" href="{{ post.url | relative_url }}">Read more →</a></p>
+  </article>
+{% endfor %}
+</div>
+
+<h2>Research Project</h2>
+
+<div class="viz-grid">
+  <article class="viz-card viz-card--blue">
+    <span class="viz-badge viz-badge--blue">Research project</span>
+    <h3>GovSim Studio: An Evidence-Based Serious Game Platform</h3>
+    <p class="viz-meta">Research team member · 2026</p>
+    <p>Contributed to framework design and testing for a serious game platform supporting evidence-based decision-making. The team was awarded full-project funding under Tsinghua University's 2026 Computational Social Science Research Award Program.</p>
+    <div class="viz-tag-cloud">
+      <span class="viz-tag">Serious game</span>
+      <span class="viz-tag">Evidence-based decision-making</span>
+      <span class="viz-tag">Computational social science</span>
+    </div>
+  </article>
+</div>

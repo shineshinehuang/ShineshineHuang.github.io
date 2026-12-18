@@ -1,10 +1,19 @@
 # main links
 main:
-  - title: "Publications"
-    url: /publications/
+  - title: "Working Papers"
+    url: /working-papers/
 
-  - title: "Portfolio"
-    url: /portfolio/
+  - title: "Internships"
+    url: /internships/
+
+  - title: "Social Service"
+    url: /social-service/
+
+  - title: "Hobbies"
+    url: /hobbies/
+
+  - title: "Personal Life"
+    url: /personal-life/
 
   - title: "CV"
     url: /cv/

@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Shanshan Huang"
 title_separator          : "-"
 name                     : &name "Shanshan Huang"
-description              : &description "Ph.D. student in Accounting at Zhejiang University"
+description              : &description "Second-year Ph.D. student in Accounting at Zhejiang University"
 url                      : https://ShineshineHuang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "shineshinehuang/ShineshineHuang.github.io"
@@ -21,10 +21,10 @@ repository               : "shineshinehuang/ShineshineHuang.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "shinehuang.png"
+  avatar           : "shanshan-avatar.jpg"
   name             : "Shanshan Huang"
   pronouns         : # example: "she/her"  
-  bio              : "Ph.D. Student in Accounting"
+  bio              : "Second-year Ph.D. Student in Accounting"
   location         : "Hangzhou, China"
   employer         : 
   uri              : # URL
@@ -200,16 +200,7 @@ kramdown:
 
 # Collections
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
   publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
     output: true
     permalink: /:collection/:path/
 
@@ -234,15 +225,6 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
   # _publications
   - scope:
       path: ""
@@ -252,23 +234,6 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
 
 
 # Sass/SCSS

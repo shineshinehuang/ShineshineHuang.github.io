@@ -1,0 +1,333 @@
+/* ==========================================================================
+   Custom visual components for Shanshan Huang's site
+   ========================================================================== */
+
+.viz-hero {
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0f9ff 55%, #fffbeb 100%);
+  border: 1px solid #d5e9e6;
+  border-radius: 18px;
+  padding: 1.4rem 1.5rem;
+  margin: 0.6rem 0 1.6rem;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
+}
+
+.viz-hero h2,
+.viz-hero h3 {
+  margin-top: 0;
+}
+
+.viz-lead {
+  font-size: 1.04rem;
+  line-height: 1.75;
+  color: #334155;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.1rem 0 1.6rem;
+}
+
+.viz-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 1.05rem 1.15rem;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.viz-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.09);
+}
+
+.viz-card h3 {
+  margin-top: 0.45rem;
+  margin-bottom: 0.35rem;
+  line-height: 1.3;
+}
+
+.viz-card p:last-child {
+  margin-bottom: 0;
+}
+
+.viz-card--teal { border-top: 4px solid #2a9d8f; }
+.viz-card--blue { border-top: 4px solid #3b82f6; }
+.viz-card--sand { border-top: 4px solid #e9c46a; }
+.viz-card--coral { border-top: 4px solid #e76f51; }
+.viz-card--rose { border-top: 4px solid #f472b6; }
+
+.viz-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none !important;
+}
+
+.viz-card-link:hover {
+  color: inherit;
+  text-decoration: none !important;
+}
+
+.viz-stat {
+  text-align: center;
+  padding: 0.95rem 0.7rem;
+}
+
+.viz-stat .num {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #0f766e;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.viz-stat .label {
+  font-size: 0.82rem;
+  color: #64748b;
+  margin-top: 0.35rem;
+}
+
+.viz-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #0f766e;
+  background: #dff5f0;
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+}
+
+.viz-badge--sand { color: #92400e; background: #fef3c7; }
+.viz-badge--coral { color: #9a3412; background: #ffedd5; }
+.viz-badge--blue { color: #1d4ed8; background: #dbeafe; }
+.viz-badge--rose { color: #9d174d; background: #fce7f3; }
+
+.viz-tag-cloud {
+  line-height: 2.15;
+}
+
+.viz-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  color: #334155;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 0.15rem 0.58rem;
+  margin: 0.15rem 0.25rem 0.15rem 0;
+}
+
+.viz-meta {
+  font-size: 0.86rem;
+  color: #64748b;
+}
+
+.viz-mini {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.6rem;
+  margin: 0.75rem 0;
+}
+
+.viz-mini-item {
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 0.55rem 0.7rem;
+  font-size: 0.8rem;
+  color: #334155;
+  line-height: 1.5;
+}
+
+.viz-mini-item strong {
+  display: block;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #0f766e;
+  margin-bottom: 0.12rem;
+}
+
+.viz-timeline {
+  position: relative;
+  margin: 1.2rem 0 1.8rem;
+  padding-left: 1.7rem;
+}
+
+.viz-timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.42rem;
+  top: 0.35rem;
+  bottom: 0.35rem;
+  width: 2px;
+  background: linear-gradient(180deg, #2a9d8f, #e9c46a);
+  border-radius: 2px;
+}
+
+.viz-timeline-item {
+  position: relative;
+  margin-bottom: 1.1rem;
+}
+
+.viz-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.47rem;
+  top: 0.4rem;
+  width: 0.65rem;
+  height: 0.65rem;
+  background: #2a9d8f;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #c7ece5;
+}
+
+.viz-timeline-date {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #0f766e;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.12rem;
+}
+
+.viz-gantt {
+  margin: 1.2rem 0 1.8rem;
+  padding: 1rem 1.1rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+}
+
+.viz-gantt-row {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 0.8rem;
+  align-items: center;
+  margin: 0.6rem 0;
+}
+
+.viz-gantt-label {
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+
+.viz-gantt-track {
+  position: relative;
+  height: 28px;
+  background: #e8eef3;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.viz-gantt-bar {
+  position: absolute;
+  top: 4px;
+  height: 20px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2a9d8f, #4cc9f0);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 20px;
+  padding: 0 0.6rem;
+  white-space: nowrap;
+  box-sizing: border-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.viz-gantt-axis {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  color: #64748b;
+  padding-left: 178px;
+  margin-top: 0.25rem;
+}
+
+@media (max-width: 700px) {
+  .viz-gantt-row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .viz-gantt-axis {
+    padding-left: 0;
+  }
+}
+
+.viz-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.viz-photo {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #e0f2fe, #fef3c7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #475569;
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 1rem;
+  border: 1px dashed #cbd5e1;
+}
+
+.viz-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.viz-feature {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  margin: 1rem 0 1.4rem;
+}
+
+.viz-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.viz-palette {
+  display: flex;
+  gap: 0.4rem;
+  margin: 0.8rem 0;
+}
+
+.viz-palette span {
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+.viz-note {
+  font-size: 0.86rem;
+  color: #64748b;
+  background: #f8fafc;
+  border-left: 3px solid #2a9d8f;
+  border-radius: 0 8px 8px 0;
+  padding: 0.7rem 0.9rem;
+  margin: 1rem 0;
+}
+
+.viz-link {
+  font-weight: 600;
+  color: #0f766e;
+}

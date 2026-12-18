@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* **Ph.D. Student in Accounting**, School of Management, Zhejiang University, Sep. 2025–Present
+* **Ph.D. Student in Accounting (Year 2)**, School of Management, Zhejiang University, Sep. 2025–Present
   * Honor: Jindu Scholarship (University-Level), Zhejiang University, 2026
 * **B.S. in Accounting**, Zhejiang University, Sep. 2021–Jun. 2025
   * GPA: 3.87/4.0
@@ -19,13 +19,29 @@ Education
 
 Research Experience
 ======
-* **What Determines Future Research Disclosures?** (working paper / first-year paper), with Weidong Xu, Zhongwei Huang, and Donghui Li
+* **What Determines Future Research Disclosures?** (working paper), with Weidong Xu, Zhongwei Huang, and Donghui Li
   * Examines researchers' disclosure of future research opportunities through voluntary disclosure theory and the proprietary costs of information sharing
   * Constructed a dataset of 5,828 articles from five leading accounting journals (1999–2025)
   * Responsible for research data construction, LLM-based disclosure identification, manual validation, regression analysis, and manuscript drafting
 * **Populism and Cross-Border Venture Capital** (ongoing project, 2026)
   * Examines how host-country populism shapes foreign VC participation, distinguishing initial investments from follow-on financing and considering local investor networks
   * Develops country-year and bilateral panel designs
+* **GovSim Studio: An Evidence-Based Serious Game Platform** (research team member, 2026)
+  * Contributed to framework design and testing; the team was awarded full-project funding under Tsinghua University's 2026 Computational Social Science Research Award Program
+
+Internships
+======
+* **KPMG, Nanjing — Audit Intern**, Feb.–Mar. 2024
+  * Prepared audit working papers and supported IPO-related audit procedures
+* **Zhongxinghua CPAs — Audit Intern**, Jul.–Aug. 2023
+  * Checked supporting vouchers; assisted with a bond issuance audit in Tai'an, Shandong
+
+Social Service
+======
+* **ESG Standard Development**, Contributor, Zhejiang University team, 2025
+  * Indicator design for the published ESG Performance Evaluation Guidelines for Nonferrous Metals Enterprises
+* **Hangzhou Asian Games — Volunteer**, Sep.–Oct. 2023
+  * English interpretation for an Asian Gymnastics Union vice president; ceremony coordination
 
 Skills
 ======
@@ -35,18 +51,7 @@ Skills
 * **Behavioral research**: Survey experiment design (Credamo); statistical analysis of behavioral data
 * **Languages**: English (IELTS 7.5)
 
-Professional & Volunteer Experience
-======
-* **ESG Standard Development**, Contributor, Zhejiang University team, 2025
-  * Indicator design for the published ESG Performance Evaluation Guidelines for Nonferrous Metals Enterprises
-* **KPMG, Nanjing — Audit Intern**, Feb.–Mar. 2024
-  * Prepared audit working papers and supported IPO-related audit procedures
-* **Hangzhou Asian Games — Volunteer**, Sep.–Oct. 2023
-  * English interpretation for an Asian Gymnastics Union vice president; ceremony coordination
-* **Zhongxinghua CPAs — Audit Intern**, Jul.–Aug. 2023
-  * Checked supporting vouchers; assisted with a bond issuance audit in Tai'an, Shandong
-
-Publications
+Working Papers
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
